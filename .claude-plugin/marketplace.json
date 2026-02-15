@@ -1719,6 +1719,29 @@
         "productivity",
         "templates"
       ]
+    },
+    {
+      "name": "plugin-gtm",
+      "source": "./plugins/plugin-gtm",
+      "description": "Go-to-market engine \u2014 analyze products, build GTM plans, generate launch content, and track launches. Part of a compound startup toolkit with plugin-architect and plugin-hive.",
+      "version": "0.1.0",
+      "author": {
+        "name": "twofoldtech-dakota",
+        "url": "https://github.com/twofoldtech-dakota"
+      },
+      "category": "business-marketing",
+      "homepage": "https://github.com/twofoldtech-dakota/plugin-gtm",
+      "keywords": [
+        "gtm",
+        "go-to-market",
+        "launch",
+        "marketing",
+        "positioning",
+        "content-generation",
+        "competitive-analysis",
+        "startup",
+        "compound-startup"
+      ]
     }
   ]
 }
