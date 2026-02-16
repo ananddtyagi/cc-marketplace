@@ -11,6 +11,30 @@
   },
   "plugins": [
     {
+      "name": "aws-cost-saver",
+      "source": "./plugins/aws-cost-saver",
+      "description": "173 AWS cost checks with Compute Optimizer ML integration, data transfer analysis, and reservation purchase recommendations",
+      "version": "2.0.0",
+      "author": {
+        "name": "Mehul Prajapati",
+        "url": "https://github.com/prajapatimehul"
+      },
+      "category": "cloud",
+      "homepage": "https://github.com/prajapatimehul/claude-aws-cost-saver",
+      "keywords": [
+        "aws",
+        "cost-optimization",
+        "cloud",
+        "finops",
+        "savings",
+        "ec2",
+        "rds",
+        "s3",
+        "lambda",
+        "eks"
+      ]
+    },
+    {
       "name": "sugar",
       "source": "./plugins/sugar",
       "description": "Transform Claude Code into an autonomous AI development powerhouse with rich task context, specialized agents, and intelligent workflow automation",
