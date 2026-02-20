@@ -1,0 +1,13 @@
+{
+  "name": "creds-vault",
+  "version": "1.0.0",
+  "description": "Frictionless credential management for Claude Code — auto-resolves API keys, DB connections, and tokens without interrupting your coding flow",
+  "author": {
+    "name": "BuluBulugege",
+    "url": "https://github.com/BuluBulugege"
+  },
+  "homepage": "https://github.com/BuluBulugege/claude-creds-vault",
+  "repository": "https://github.com/BuluBulugege/claude-creds-vault",
+  "license": "MIT",
+  "keywords": ["credentials", "api-keys", "database", "vault", "automation", "productivity"]
+}
