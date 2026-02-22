@@ -1,0 +1,13 @@
+{
+  "name": "agent-analytics",
+  "version": "1.0.0",
+  "description": "Analytics your AI agent can actually use. Track, analyze, run A/B experiments, and optimize across multiple projects via CLI.",
+  "author": {
+    "name": "Danny Shmueli",
+    "url": "https://github.com/dannyshmueli"
+  },
+  "homepage": "https://agentanalytics.sh",
+  "repository": "https://github.com/Agent-Analytics/agent-analytics-plugin",
+  "license": "MIT",
+  "keywords": ["analytics", "tracking", "experiments", "ab-testing", "mcp"]
+}
