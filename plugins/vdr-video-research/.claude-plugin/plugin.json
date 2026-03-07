@@ -1,0 +1,21 @@
+{
+  "name": "vdr-video-research",
+  "description": "Search and analyze 5M+ videos and ads with AI-powered deep research",
+  "version": "1.0.0",
+  "author": {
+    "name": "DeepVideoLab.ai",
+    "url": "https://github.com/deepvideolab-ai"
+  },
+  "repository": "https://github.com/deepvideolab-ai/vdr-plugins",
+  "homepage": "https://github.com/deepvideolab-ai/vdr-plugins",
+  "keywords": [
+    "video",
+    "research",
+    "ads",
+    "mcp",
+    "search",
+    "analysis",
+    "marketing"
+  ],
+  "license": "MIT"
+}
