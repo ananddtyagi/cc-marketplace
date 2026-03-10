@@ -1719,6 +1719,26 @@
         "productivity",
         "templates"
       ]
+    },
+    {
+      "name": "project-boundary",
+      "source": "./plugins/project-boundary",
+      "description": "Security hook that blocks destructive commands and file operations outside the project directory",
+      "version": "1.0.0",
+      "author": {
+        "name": "Justyna Wojtczak",
+        "url": "https://github.com/justi"
+      },
+      "category": "security",
+      "repository": "https://github.com/justi/claude-code-project-boundary",
+      "homepage": "https://github.com/justi/claude-code-project-boundary",
+      "keywords": [
+        "security",
+        "hooks",
+        "safety",
+        "guard",
+        "project-boundary"
+      ]
     }
   ]
 }
