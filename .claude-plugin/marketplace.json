@@ -1719,6 +1719,27 @@
         "productivity",
         "templates"
       ]
+    },
+    {
+      "name": "vdr-video-research",
+      "source": "./plugins/vdr-video-research",
+      "description": "Search and analyze 5M+ videos and ads with AI-powered deep research",
+      "version": "1.0.0",
+      "author": {
+        "name": "DeepVideoLab.ai",
+        "url": "https://github.com/deepvideolab-ai"
+      },
+      "category": "research",
+      "homepage": "https://videodeepresearch.com",
+      "keywords": [
+        "video",
+        "research",
+        "ads",
+        "analysis",
+        "mcp",
+        "ai",
+        "search"
+      ]
     }
   ]
 }
