@@ -1,0 +1,13 @@
+{
+  "name": "claude-agents-plugin",
+  "version": "1.0.0",
+  "description": "Agent orchestration for Claude Code. Breaks complex tasks into tracked, parallel sub-agents with hierarchical markdown file trees. Context-aware — scans your existing codebase before making changes, manages dependencies between agents, and tracks progress with timestamped logs. Zero dependencies, pure Python.",
+  "author": {
+    "name": "TanmayKallakuri",
+    "url": "https://github.com/TanmayKallakuri"
+  },
+  "homepage": "https://github.com/TanmayKallakuri/claude-agents-plugin",
+  "repository": "https://github.com/TanmayKallakuri/claude-agents-plugin",
+  "license": "MIT",
+  "keywords": ["agents", "orchestration", "task-management", "subagents", "workflow"]
+}
