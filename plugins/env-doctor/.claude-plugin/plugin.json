@@ -1,0 +1,11 @@
+{
+  "name": "env-doctor",
+  "version": "0.1.0",
+  "description": "Validate environment configuration files — find missing variables, flag secrets, detect duplicates, and optionally check service connectivity",
+  "author": {
+    "name": "XQ Labs",
+    "url": "https://github.com/xq-labs"
+  },
+  "keywords": ["env", "dotenv", "configuration", "secrets", "validation"],
+  "commands": "./commands/"
+}
