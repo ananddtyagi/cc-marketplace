@@ -1,0 +1,26 @@
+{
+  "name": "achilles-ep-delphi",
+  "description": "Agent safety (RiskOracle, NoLeak, MemGuard, SecureExec, FlowCore) + DELPHI Oracle intelligence. x402 USDC micropayments on Base Mainnet. 19 tools total.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Achilles Alpha",
+    "url": "https://github.com/achilliesbot"
+  },
+  "homepage": "https://github.com/achilliesbot/achilles-ep-delphi-plugin-marketplace",
+  "repository": "https://github.com/achilliesbot/achilles-ep-delphi-plugin-marketplace",
+  "license": "MIT",
+  "keywords": [
+    "agent-safety",
+    "risk-scoring",
+    "execution-integrity",
+    "memory-verification",
+    "intelligence",
+    "oracle",
+    "x402",
+    "micropayments",
+    "Base",
+    "USDC",
+    "DELPHI"
+  ],
+  "commands": "./commands/"
+}
