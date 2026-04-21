@@ -1,6 +1,6 @@
 {
   "name": "accessibility-expert",
-  "description": "Examples:",
+  "description": "WCAG accessibility expert for auditing, remediating, and ensuring inclusive design compliance across web and mobile platforms.",
   "version": "1.0.0",
   "author": {
     "name": "Alysson Franklin"
