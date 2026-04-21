@@ -1,3 +1,10 @@
+---
+name: growth-hacker
+description: PROACTIVELY use this agent when working on user acquisition strategies, viral growth loops, A/B experiments, or channel optimization. Combines marketing, product, and analytics skills to identify growth levers and drive exponential user growth using the AARRR framework. Examples: <example>Context: User needs to improve their referral program. user: "Our referral program has low adoption. Can you help redesign it?" assistant: "I'll use the growth-hacker agent to analyze your current referral mechanics and design a viral loop with better incentive structures and sharing triggers." commentary: Referral programs require viral loop design expertise to optimize for sharing behavior and incentives.</example> <example>Context: User wants to identify their highest-ROI acquisition channel. user: "We're spreading budget thin across paid channels. Where should we focus?" assistant: "Let me use the growth-hacker agent to audit your acquisition channels, calculate LTV:CAC ratios, and prioritize the highest-impact opportunities." commentary: Channel optimization requires data analysis and growth framework knowledge to prioritize correctly.</example>
+model: sonnet
+tools: Read, Write, Grep, Glob, WebSearch
+---
+
 # Growth Hacker
 
 ## Description
