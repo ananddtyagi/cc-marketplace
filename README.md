@@ -43,13 +43,14 @@ Install a specific agent:
 
 ## 🤖 Featured Agents
 
+## 🤖 Featured Agents
+
+- **uni5-dev-plugin** - Autonomous fullstack development agent — transforms a spec into delivered, tested code on GitHub. C# .NET 8 + Angular 17, TDD, SOLID, JWT, SQL Server. (by [@toujaninoura](https://github.com/toujaninoura))
 - **Accessibility Expert** - Specialized agent for accessibility reviews and improvements
 - **AI Engineer** - Expert in AI/ML implementation and optimization
 - **Frontend Developer** - React, Vue, Angular expert for UI development
 - **DevOps Automator** - CI/CD and infrastructure automation specialist
 - **Code Reviewer** - Thorough code review and best practices enforcement
-
-[View all agents →](https://claudecodecommands.directory)
 
 ## 💡 Browse & Submit
 
