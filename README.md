@@ -43,6 +43,7 @@ Install a specific agent:
 
 ## 🤖 Featured Agents
 
+- **Social Publishing** - Schedule and publish social media posts across 13 platforms (X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, Pinterest) via SocialClaw
 - **Accessibility Expert** - Specialized agent for accessibility reviews and improvements
 - **AI Engineer** - Expert in AI/ML implementation and optimization
 - **Frontend Developer** - React, Vue, Angular expert for UI development

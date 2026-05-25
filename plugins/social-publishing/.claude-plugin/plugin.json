@@ -1,0 +1,13 @@
+{
+  "name": "social-publishing",
+  "version": "1.0.0",
+  "description": "Schedule and publish social media posts across 13 platforms (X, LinkedIn, Instagram, Facebook Pages, TikTok, Discord, Telegram, YouTube, Reddit, WordPress, Pinterest) via the SocialClaw API. One workspace API key for campaigns, media upload, schedule validation, and run analytics.",
+  "author": {
+    "name": "ndesv21",
+    "url": "https://github.com/ndesv21"
+  },
+  "homepage": "https://getsocialclaw.com",
+  "repository": "https://github.com/ndesv21/socialclaw",
+  "license": "MIT",
+  "keywords": ["social-media", "publishing", "scheduling", "marketing", "twitter", "linkedin", "instagram", "tiktok"]
+}
