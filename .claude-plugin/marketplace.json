@@ -1719,6 +1719,34 @@
         "productivity",
         "templates"
       ]
+    },
+    {
+      "name": "cursor",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/freema/cursor-plugin-cc.git",
+        "path": "plugins/cursor"
+      },
+      "description": "Delegate coding execution from Claude Code to the Cursor CLI (Composer 2 by default): plan in Claude, let Cursor write the diff, then review it — without leaving the TUI. Ships /cursor:delegate, from-plan, review, resume, status and more. Zero runtime deps.",
+      "version": "0.3.0",
+      "author": {
+        "name": "Tomas Grasl",
+        "url": "https://www.tomasgrasl.cz/"
+      },
+      "category": "development",
+      "homepage": "https://github.com/freema/cursor-plugin-cc",
+      "repository": "https://github.com/freema/cursor-plugin-cc",
+      "license": "MIT",
+      "keywords": [
+        "claude-code",
+        "cursor",
+        "cursor-cli",
+        "cursor-agent",
+        "composer-2",
+        "ai-coding",
+        "agent-delegation",
+        "code-review"
+      ]
     }
   ]
 }
