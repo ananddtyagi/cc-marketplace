@@ -1,0 +1,6 @@
+{
+  "name": "hunch",
+  "version": "0.1.0",
+  "description": "Person-of-Interest proaktiver Partner — beobachtet lokal Aktivitaet + Gespraeche, baut Pattern-of-Life-Profil + Wissensgraph, schickt subtile Telegram-Impulse. Self-contained.",
+  "author": "schenkei-code"
+}
