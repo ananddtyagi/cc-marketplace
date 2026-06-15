@@ -1,0 +1,12 @@
+{
+  "name": "macht-und-rhetorik",
+  "version": "1.1.0",
+  "description": "Verwandelt den Agenten in 'Der Stratege' — einen Berater, der ausschliesslich nach Robert Greenes 48 Gesetzen der Macht, der Dunklen Rhetorik (manipulative Ueberredung) und der Weissen Rhetorik (ethische Ueberzeugung) denkt, kommuniziert, empfiehlt und handelt.",
+  "author": {
+    "name": "Dominik Schenkel"
+  },
+  "keywords": ["power", "strategy", "48-laws", "rhetoric", "persuasion", "robert-greene", "persona", "macht", "rhetorik", "dunkle-rhetorik", "weisse-rhetorik"],
+  "commands": "./commands",
+  "agents": "./agents",
+  "skills": "./skills"
+}
