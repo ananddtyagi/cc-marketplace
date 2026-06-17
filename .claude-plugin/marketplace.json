@@ -1719,6 +1719,25 @@
         "productivity",
         "templates"
       ]
+    },
+    {
+      "name": "cantos",
+      "source": "./plugins/cantos",
+      "description": "A self-improving, multi-agent assistant orchestrator for Claude Code. Scaffold the full writable system with /cantos:init, or run it for one session with /cantos:start.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Brian Chen",
+        "url": "https://github.com/ne11nn"
+      },
+      "homepage": "https://github.com/ne11nn/cantos-plugin",
+      "license": "MIT",
+      "keywords": [
+        "orchestrator",
+        "multi-agent",
+        "assistant",
+        "self-improving",
+        "claude-code"
+      ]
     }
   ]
 }
