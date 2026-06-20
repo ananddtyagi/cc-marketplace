@@ -1719,6 +1719,26 @@
         "productivity",
         "templates"
       ]
+    },
+    {
+      "name": "hermes-tweet",
+      "source": "./plugins/hermes-tweet",
+      "description": "Native Hermes Agent X/Twitter plugin guidance for read-first workflows and approval-gated actions",
+      "version": "0.1.6",
+      "author": {
+        "name": "Xquik",
+        "url": "https://github.com/Xquik-dev"
+      },
+      "category": "automation",
+      "homepage": "https://github.com/Xquik-dev/hermes-tweet#readme",
+      "keywords": [
+        "hermes-agent",
+        "hermes-plugin",
+        "twitter",
+        "x",
+        "social-media",
+        "automation"
+      ]
     }
   ]
 }
