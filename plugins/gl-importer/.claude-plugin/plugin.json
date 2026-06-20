@@ -1,0 +1,22 @@
+{
+  "name": "gl-importer",
+  "description": "Import CSV/XLSX accounting data into QuickBooks Online or Xero via the Synder Importer API. Bundles an MCP server (full read+write) plus the gl-importer agent skill.",
+  "version": "0.1.1",
+  "author": {
+    "name": "Synder",
+    "email": "help@synder.com"
+  },
+  "homepage": "https://importer.synder.com",
+  "repository": "https://github.com/SynderAccounting/gl-importer-plugin",
+  "license": "MIT",
+  "keywords": [
+    "synder",
+    "importer",
+    "quickbooks",
+    "xero",
+    "accounting",
+    "csv",
+    "xlsx",
+    "mcp"
+  ]
+}
