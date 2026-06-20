@@ -11,6 +11,29 @@
   },
   "plugins": [
     {
+      "name": "gl-importer",
+      "source": "./plugins/gl-importer",
+      "description": "Import CSV/XLSX accounting data into QuickBooks Online or Xero via the Synder Importer API. 19 MCP tools + the gl-importer agent skill.",
+      "version": "0.1.1",
+      "author": {
+        "name": "Synder",
+        "url": "https://github.com/SynderAccounting",
+        "email": "help@synder.com"
+      },
+      "category": "integrations",
+      "homepage": "https://importer.synder.com",
+      "keywords": [
+        "synder",
+        "importer",
+        "quickbooks",
+        "xero",
+        "accounting",
+        "csv",
+        "xlsx",
+        "mcp"
+      ]
+    },
+    {
       "name": "sugar",
       "source": "./plugins/sugar",
       "description": "Transform Claude Code into an autonomous AI development powerhouse with rich task context, specialized agents, and intelligent workflow automation",
