@@ -1719,6 +1719,29 @@
         "productivity",
         "templates"
       ]
+    },
+    {
+      "name": "backend-security",
+      "source": "./plugins/backend-security",
+      "description": "Defensive backend security: full-codebase audits, dependency/config scanning, secure-coding guidance, and a phased zero-to-hardened roadmap. OWASP Top 10 / ASVS anchored, benchmarked against NodeGoat",
+      "version": "0.2.0",
+      "author": {
+        "name": "Ghostfreak-cypher",
+        "url": "https://github.com/Ghostfreak-cypher"
+      },
+      "category": "security",
+      "homepage": "https://github.com/Ghostfreak-cypher/backend-security-skill",
+      "keywords": [
+        "security",
+        "appsec",
+        "owasp",
+        "asvs",
+        "audit",
+        "backend",
+        "vulnerability",
+        "code-review",
+        "hardening"
+      ]
     }
   ]
 }
