@@ -1,0 +1,27 @@
+{
+  "name": "gh-review-loop",
+  "displayName": "GH Review Loop",
+  "description": "Clears AI reviewer feedback on your PR: reads real review-thread state, sweeps the sibling instances the reviewer missed, gates every push on your repo's own tests, then requests re-review \u2014 hard-capped so it can never spam the PR. Works with Codex out of the box, or any reviewer bot you configure.",
+  "version": "0.2.34",
+  "author": {
+    "name": "Oren Ashkenazy",
+    "email": "oren.as@gmail.com"
+  },
+  "homepage": "https://github.com/OrenAshkenazy/gh-review-loop",
+  "repository": "https://github.com/OrenAshkenazy/gh-review-loop",
+  "license": "MIT",
+  "keywords": [
+    "code-review",
+    "ai-code-review",
+    "pull-request",
+    "review-automation",
+    "codex",
+    "coderabbit",
+    "copilot",
+    "review-bot",
+    "pattern-sweep",
+    "severity-aware",
+    "graphql",
+    "gh-cli"
+  ]
+}

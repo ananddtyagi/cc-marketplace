@@ -1719,6 +1719,29 @@
         "productivity",
         "templates"
       ]
+    },
+    {
+      "name": "gh-review-loop",
+      "source": "./plugins/gh-review-loop",
+      "description": "Fixes AI reviewer findings on your PR including the sibling instances the bot missed, runs your repo's tests before pushing, and stops at a hard cycle cap",
+      "version": "0.2.34",
+      "author": {
+        "name": "Oren Ashkenazy",
+        "url": "https://github.com/OrenAshkenazy",
+        "email": "oren.as@gmail.com"
+      },
+      "category": "code-review",
+      "homepage": "https://github.com/OrenAshkenazy/gh-review-loop",
+      "keywords": [
+        "code-review",
+        "ai-code-review",
+        "pull-request",
+        "review-automation",
+        "codex",
+        "coderabbit",
+        "pattern-sweep",
+        "severity-aware"
+      ]
     }
   ]
 }
