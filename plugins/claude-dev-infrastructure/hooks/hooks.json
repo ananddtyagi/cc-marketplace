@@ -1,49 +1,42 @@
 {
+  "description": "Task-lock and master-plan hooks. PreToolUse(Edit|Write): task-lock-enforcer prevents concurrent editing of task files by multiple Claude sessions; master-plan-reminder reminds to update MASTER_PLAN.md when modifying tracked files. SessionStart: session-lock-awareness shows active task locks from other sessions. SessionEnd: session-lock-release releases task locks.",
   "hooks": {
     "PreToolUse": [
       {
-        "name": "task-lock-enforcer",
         "matcher": "Edit|Write",
-        "description": "Prevents concurrent editing of task files by multiple Claude sessions",
         "hooks": [
           {
             "type": "command",
-            "command": "./hooks/task-lock-enforcer.sh"
+            "command": "${CLAUDE_PLUGIN_ROOT}/hooks/task-lock-enforcer.sh"
           }
         ]
       },
       {
-        "name": "master-plan-reminder",
         "matcher": "Edit|Write",
-        "description": "Reminds to update MASTER_PLAN.md when modifying tracked files",
         "hooks": [
           {
             "type": "command",
-            "command": "./hooks/master-plan-reminder.sh"
+            "command": "${CLAUDE_PLUGIN_ROOT}/hooks/master-plan-reminder.sh"
           }
         ]
       }
     ],
     "SessionStart": [
       {
-        "name": "session-lock-awareness",
-        "description": "Shows active task locks from other sessions at startup",
         "hooks": [
           {
             "type": "command",
-            "command": "./hooks/session-lock-awareness.sh"
+            "command": "${CLAUDE_PLUGIN_ROOT}/hooks/session-lock-awareness.sh"
           }
         ]
       }
     ],
     "SessionEnd": [
       {
-        "name": "session-lock-release",
-        "description": "Releases task locks when session ends",
         "hooks": [
           {
             "type": "command",
-            "command": "./hooks/session-lock-release.sh"
+            "command": "${CLAUDE_PLUGIN_ROOT}/hooks/session-lock-release.sh"
           }
         ]
       }
