@@ -1719,6 +1719,28 @@
         "productivity",
         "templates"
       ]
+    },
+    {
+      "name": "mcpmails",
+      "source": "./plugins/mcpmails",
+      "description": "Remote Streamable HTTP MCP server (https://mcpmails.com/mcp) and 3 Agent Skills (mcpmails-physical, mcpmails-hyper-abm, mcpmails-bespoke-negotiator) for sending real physical USPS mail (photo postcards, First-Class letters, Certified Mail + Return Receipt, MICR checks, bulk CSV, EDDM) and custom-domain email via Stripe or HTTP x402 Base USDC.",
+      "version": "1.5.0",
+      "author": {
+        "name": "MCPMails",
+        "url": "https://mcpmails.com"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/FlicLabs/mcpmails-mcp",
+      "keywords": [
+        "physical-mail",
+        "usps",
+        "certified-mail",
+        "postcards",
+        "eddm",
+        "email",
+        "mcp",
+        "x402"
+      ]
     }
   ]
 }
