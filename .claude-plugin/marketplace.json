@@ -1719,6 +1719,26 @@
         "productivity",
         "templates"
       ]
+    },
+    {
+      "name": "health-vietnam",
+      "source": "./plugins/health-vietnam",
+      "description": "Multilingual medical Q&A, lab interpretation, WHO Asia-Pacific nutrition planning, maternal wellness, and SEA health navigation skills backed by a zero-auth Remote MCP server across 15 languages.",
+      "version": "1.1.0",
+      "author": {
+        "name": "Health Vietnam",
+        "url": "https://github.com/healthvietnam/healthvietnam.com"
+      },
+      "category": "general",
+      "homepage": "https://github.com/healthvietnam/healthvietnam.com",
+      "keywords": [
+        "health",
+        "medical",
+        "clinical-calculators",
+        "nutrition",
+        "multilingual",
+        "mcp"
+      ]
     }
   ]
 }
