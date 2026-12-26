@@ -1719,6 +1719,30 @@
         "productivity",
         "templates"
       ]
+    },
+    {
+      "name": "bump-tools",
+      "source": "./plugins/bump-tools",
+      "description": "Remote Streamable HTTP MCP server (https://tools.bump.fm/api/mcp, 36 deterministic non-AI audio & music tools) and 8 Agent Skills for audio mastering, EBU R128 LUFS metering, BPM/key detection, stem prep, split sheets, DistroKid/TuneCore royalty CSV auditing, DJ library conversion, and guitar rig physics.",
+      "version": "3.1.0",
+      "author": {
+        "name": "Bump.fm",
+        "url": "https://bump.fm"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/BumpIntoPresent/bump-tools-mcp",
+      "keywords": [
+        "music",
+        "audio",
+        "mastering",
+        "lufs",
+        "dsp",
+        "royalties",
+        "dj",
+        "guitar",
+        "mcp",
+        "streamable-http"
+      ]
     }
   ]
 }
